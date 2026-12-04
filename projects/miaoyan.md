@@ -8,7 +8,7 @@ MiaoYan is an open source project by [Tw93](https://tw93.fun) with 8.9K GitHub s
 
 License: MIT
 
-Latest release: V4.12.0 (2026-11-25)
+Latest release: V4.13.0 (2026-12-03)
 
 ## Key Features
 
