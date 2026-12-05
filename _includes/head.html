@@ -457,6 +457,22 @@
         "license": "https://spdx.org/licenses/MIT.html",
         "isAccessibleForFree": true,
         "author": { "@id": "{{ site.url }}/#person" }
+      },
+      {
+        "@type": "ItemList",
+        "@id": {{ canonical | append: '#latest-posts' | jsonify }},
+        "name": {% if is_english_surface %}"Latest posts on Tw93's Blog"{% else %}"Tw93 的最新文章"{% endif %},
+        "itemListElement": [
+          {% if is_english_surface %}{% assign listed_posts = site.posts_en | where: "hidden", nil | where: "hide", nil | sort: 'date' | reverse | slice: 0, 10 %}{% else %}{% assign listed_posts = paginator.posts | default: site.posts | slice: 0, 10 %}{% endif %}
+          {% for item in listed_posts %}
+          {
+            "@type": "ListItem",
+            "position": {{ forloop.index }},
+            "name": {{ item.title | jsonify }},
+            "url": {{ site.url | append: item.url | jsonify }}
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
       }
     ]
   }
