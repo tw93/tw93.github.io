@@ -1,0 +1,45 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Tw93",
+    "identifier": "did:web:tw93.fun"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:tw93.fun:llms",
+      "displayName": "Tw93 Blog & Projects Index (llms.txt)",
+      "type": "text/plain",
+      "url": "https://tw93.fun/llms.txt"
+    },
+    {
+      "identifier": "urn:air:tw93.fun:llms-full",
+      "displayName": "Tw93 Full Knowledge Base (llms-full.txt)",
+      "type": "text/plain",
+      "url": "https://tw93.fun/llms-full.txt"
+    },
+    {
+      "identifier": "urn:air:tw93.fun:overview-md",
+      "displayName": "Tw93 Markdown Overview",
+      "type": "text/markdown",
+      "url": "https://tw93.fun/index.md"
+    },
+    {
+      "identifier": "urn:air:tw93.fun:pricing-md",
+      "displayName": "Tw93 Products Pricing & Licensing",
+      "type": "text/markdown",
+      "url": "https://tw93.fun/pricing.md"
+    },
+    {
+      "identifier": "urn:air:tw93.fun:openapi",
+      "displayName": "Tw93 Static JSON API (OpenAPI 3.1)",
+      "type": "application/vnd.oai.openapi+json;version=3.1.0",
+      "url": "https://tw93.fun/openapi.json"
+    },
+    {
+      "identifier": "urn:air:tw93.fun:sitemap",
+      "displayName": "Tw93 Sitemap",
+      "type": "application/xml",
+      "url": "https://tw93.fun/sitemap.xml"
+    }
+  ]
+}

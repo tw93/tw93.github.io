@@ -1,9 +1,7 @@
 # robots.txt for tw93.fun
-# Every crawler is allowed. The Content-Signal lines state, per tier, what each
-# group of crawlers may do with the content once it has been fetched.
+# Every search engine, AI retrieval bot, and model training crawler is allowed.
 
 User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /_site/
 Disallow: /css/
@@ -35,19 +33,15 @@ Sitemap: https://tw93.fun/sitemap-ai.xml
 # ---------------------------------------------------------------------------
 
 User-agent: Googlebot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Bingbot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Applebot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: DuckAssistBot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # ---------------------------------------------------------------------------
@@ -56,31 +50,24 @@ Allow: /
 # ---------------------------------------------------------------------------
 
 User-agent: ChatGPT-User
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: OAI-SearchBot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Claude-User
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Claude-SearchBot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Claude-Web
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: PerplexityBot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Perplexity-User
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # ---------------------------------------------------------------------------
@@ -90,29 +77,22 @@ Allow: /
 # ---------------------------------------------------------------------------
 
 User-agent: GPTBot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: ClaudeBot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: anthropic-ai
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Google-Extended
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: CCBot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Bytespider
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 User-agent: Meta-ExternalAgent
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /

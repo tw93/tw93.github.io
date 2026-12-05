@@ -110,6 +110,9 @@
   {% endif %}
 
   <link rel="canonical" href="{{ canonical | escape }}">
+  <link rel="alternate" type="text/markdown" href="{{ site.url }}/index.md">
+  <link rel="alternate" type="text/plain" href="{{ site.url }}/llms.txt" title="llms.txt">
+  <link rel="ai-catalog" href="{{ site.url }}/.well-known/ai-catalog.json">
   {% if page.collection == 'posts' or page.collection == 'posts_en' %}{% unless page.layout == 'ppt' %}
   <link rel="alternate" type="text/markdown" href="{{ site.url }}{{ page.url | replace: '.html', '.md' }}" title="Markdown">
   {% endunless %}{% endif %}

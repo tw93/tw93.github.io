@@ -38,6 +38,16 @@
       "statusCode": 308
     },
     {
+      "source": "/about",
+      "destination": "/about.html",
+      "statusCode": 308
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html",
+      "statusCode": 308
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -175,6 +185,10 @@
         {
           "key": "Content-Type",
           "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept, Accept-Encoding"
         },
         {
           "key": "Access-Control-Allow-Origin",
@@ -348,11 +362,11 @@
       "headers": [
         {
           "key": "Vary",
-          "value": "Accept"
+          "value": "Accept, Accept-Encoding"
         },
         {
           "key": "Link",
-          "value": "</sitemap.xml>; rel=\"sitemap\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"alternate\"; type=\"text/plain\", </openapi.json>; rel=\"service-desc\"; type=\"application/vnd.oai.openapi+json;version=3.1.0\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/agent.json>; rel=\"service-meta\"; type=\"application/json\", </feed.xml>; rel=\"alternate\"; type=\"application/atom+xml\", </about.html>; rel=\"author\", </privacy.html>; rel=\"privacy-policy\""
+          "value": "</sitemap.xml>; rel=\"sitemap\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"alternate\"; type=\"text/plain\", </.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/json\", </openapi.json>; rel=\"service-desc\"; type=\"application/vnd.oai.openapi+json;version=3.1.0\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/agent.json>; rel=\"service-meta\"; type=\"application/json\", </feed.xml>; rel=\"alternate\"; type=\"application/atom+xml\", </about.html>; rel=\"author\", </privacy.html>; rel=\"privacy-policy\""
         }
       ]
     }
