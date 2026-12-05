@@ -43,6 +43,11 @@
       "statusCode": 308
     },
     {
+      "source": "/contact",
+      "destination": "/about.html",
+      "statusCode": 308
+    },
+    {
       "source": "/privacy",
       "destination": "/privacy.html",
       "statusCode": 308
