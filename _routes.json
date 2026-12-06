@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "include": [
+    "/",
+    "/*/*.html",
+    "/en/*/*.html"
+  ],
+  "exclude": [
+    "/css/*",
+    "/js/*",
+    "/images/*",
+    "/files/*",
+    "/api/*",
+    "/.well-known/*"
+  ]
+}

@@ -64,7 +64,7 @@ collections:
     sort_by: date
 
 # `.well-known` is a dot-directory, so Jekyll skips it unless it is listed here.
-include: [".htaccess", ".well-known", "robots.txt", "llms.txt", "llms-full.txt", "api", "projects", "6ff2b87724ac930114bf05c74db50bb5.txt"]
+include: [".htaccess", ".well-known", "_headers", "_redirects", "_routes.json", "robots.txt", "llms.txt", "llms-full.txt", "api", "projects", "6ff2b87724ac930114bf05c74db50bb5.txt"]
 exclude:
   [
     "Gemfile",
@@ -79,6 +79,8 @@ exclude:
     "scripts",
     "tests",
     "docs",
+    "functions",
+    "wrangler.toml",
   ]
 
 # Plugins

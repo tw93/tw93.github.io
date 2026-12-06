@@ -1,0 +1,45 @@
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+concurrency:
+  group: cf-pages-tw93-blog
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Cloudflare token
+        id: check
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -n "$CF_TOKEN" ]; then echo "enabled=true" >> "$GITHUB_OUTPUT"; else echo "enabled=false" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.enabled == 'true'
+
+      - uses: ruby/setup-ruby@v1
+        if: steps.check.outputs.enabled == 'true'
+        with:
+          bundler-cache: true
+
+      - name: Build Jekyll site
+        if: steps.check.outputs.enabled == 'true'
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+          LANG: en_US.UTF-8
+          RUBYOPT: -E utf-8
+
+      - name: Deploy to Cloudflare Pages
+        if: steps.check.outputs.enabled == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: 7f6acbc1590d877081b880608a039338
+          command: pages deploy _site --project-name=tw93-blog --branch=main
