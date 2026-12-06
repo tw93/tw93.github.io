@@ -81,6 +81,11 @@ exclude:
     "docs",
     "functions",
     "wrangler.toml",
+    "images/weekly.png",
+    "files/pdfs/2023AI.pdf",
+    "files/pdfs/new-fe.pdf",
+    "files/pdfs/聊聊未来技术趋势_Tw93.pdf",
+    "files/pdfs/工程师如何更好投资_Tw93.pdf",
   ]
 
 # Plugins

@@ -53,6 +53,31 @@
       "statusCode": 308
     },
     {
+      "source": "/images/weekly.png",
+      "destination": "https://cdn.tw93.fun/blog-assets/images/weekly.png",
+      "statusCode": 301
+    },
+    {
+      "source": "/files/pdfs/2023AI.pdf",
+      "destination": "https://cdn.tw93.fun/blog-assets/files/pdfs/2023AI.pdf",
+      "statusCode": 301
+    },
+    {
+      "source": "/files/pdfs/new-fe.pdf",
+      "destination": "https://cdn.tw93.fun/blog-assets/files/pdfs/new-fe.pdf",
+      "statusCode": 301
+    },
+    {
+      "source": "/files/pdfs/%E8%81%8A%E8%81%8A%E6%9C%AA%E6%9D%A5%E6%8A%80%E6%9C%AF%E8%B6%8B%E5%8A%BF_Tw93.pdf",
+      "destination": "https://cdn.tw93.fun/blog-assets/files/pdfs/future-tech-trends-tw93.pdf",
+      "statusCode": 301
+    },
+    {
+      "source": "/files/pdfs/%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%A6%82%E4%BD%95%E6%9B%B4%E5%A5%BD%E6%8A%95%E8%B5%84_Tw93.pdf",
+      "destination": "https://cdn.tw93.fun/blog-assets/files/pdfs/engineer-investing-tw93.pdf",
+      "statusCode": 301
+    },
+    {
       "source": "/",
       "has": [
         {
