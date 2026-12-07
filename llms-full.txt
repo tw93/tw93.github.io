@@ -9,7 +9,7 @@ Tw93 is a product engineer based in Hangzhou, China. He designs, builds, and mai
 - **Values**: Believes in AI, invests in AI, believes in long-termism. Dislikes tech celebrity culture and hype.
 - **Philosophy**: Tools should be small, fast, and solve one problem well.
 - **How readers describe the work**: not chasing hype, restraint over feature count, light and genuinely usable, attention to aesthetic detail, long-termism, and something of the Hackers & Painters spirit. In the original Chinese: 不追热点、简洁克制、轻量好用、审美细节、长期主义、黑客与画家的气质.
-- **GitHub**: 179K+ stars, 18K+ forks, 14,091 followers
+- **GitHub**: 179K+ stars, 18K+ forks, 14,099 followers
 
 He prefers Rust for performance-critical systems, Swift for macOS-native experiences, and keeps dependencies minimal. He actively maintains his projects, responds to community issues, and publishes a weekly newsletter (潮流周刊) covering tech discoveries and lifestyle.
 
@@ -34,8 +34,8 @@ Pake wraps any web page into a native desktop application using Tauri v2. A typi
 
 - Website: https://pake.run
 - Source: https://github.com/tw93/Pake
-- Stars: 64,268
-- Forks: 13,121
+- Stars: 64,287
+- Forks: 13,122
 - Stack: Rust, Tauri v2, TypeScript
 - License: GPL-3.0
 - Latest Release: V3.21.0 "Doorway" (2026-11-23)
@@ -113,7 +113,7 @@ Kaku (書く) is a deeply customized WezTerm fork for macOS. It keeps full Lua a
 
 - Website: https://kaku.fun
 - Source: https://github.com/tw93/Kaku
-- Stars: 6,287
+- Stars: 6,291
 - Forks: 333
 - Stack: Rust, Lua, Metal/GPU
 - License: MIT
@@ -200,8 +200,8 @@ MiaoYan (妙言) is a native Markdown note app. The recommended App Store editio
 
 - Website: https://miaoyan.app
 - Source: https://github.com/tw93/MiaoYan
-- Stars: 8,868
-- Forks: 533
+- Stars: 8,874
+- Forks: 534
 - Stack: Swift, AppKit
 - License: MIT
 - Requirements: macOS 12.0 or later. The App Store edition also runs on iPhone and iPad with iOS 18.0 or later.
@@ -279,8 +279,8 @@ The open-source Mac app is also available through Homebrew (`brew install --cask
 Mole is a macOS system maintenance tool that runs in the terminal. It clears caches, removes apps with their leftovers, runs maintenance tasks, maps disk usage, and shows live system status. Built with Shell and Go, licensed GPL-3.0. Mole for Mac (https://mole.fit) is a separate paid native app with its own code and licence, not a GUI wrapper around this CLI.
 
 - Source: https://github.com/tw93/Mole
-- Stars: 77,271
-- Forks: 2,809
+- Stars: 77,398
+- Forks: 2,817
 - Stack: Shell, Go
 - License: GPL-3.0
 - Requirements: macOS (macOS 12 or later; macOS 14 or later for the Homebrew path). A separate Windows CLI lives on the windows branch and installs with `scoop install mole`.
@@ -499,8 +499,8 @@ A: No. Yado is a closed source commercial product. Guides, bug reports and featu
 Waza is a pack of eight skills that give an AI coding agent a repeatable workflow for planning, UI work, review, debugging, prose, research, reading sources, and config audits. One install writes a canonical copy into the shared ~/.agents/skills store, so Claude Code, Codex, Cursor, Antigravity CLI, and other agents reading that directory pick it up.
 
 - Source: https://github.com/tw93/Waza
-- Stars: 7,674
-- Forks: 439
+- Stars: 7,675
+- Forks: 440
 - Stack: Markdown, Shell
 - License: MIT
 - Latest Release: v3.43.0 "V3.43.0 Lean 🪶" (2026-12-03)
@@ -569,8 +569,8 @@ Kami is a document design system that produces beautifully typeset PDFs. It uses
 
 - Website: https://kami.tw93.fun
 - Source: https://github.com/tw93/Kami
-- Stars: 12,727
-- Forks: 595
+- Stars: 12,747
+- Forks: 598
 - Stack: HTML, CSS, Python
 - License: MIT
 - Latest Release: V1.21.0 "Social Cards" (2026-12-03)
@@ -926,7 +926,7 @@ A: Both. His blog (tw93.fun) has posts in both languages. Project documentation 
 A: Pake uses Tauri (Rust + system WebView) instead of bundling Chromium. Apps are ~20x smaller and more resource-efficient.
 
 **Q: What is 潮流周刊 (Trendy Weekly)?**
-A: A Chinese-language weekly newsletter curating tech discoveries, interesting tools, and lifestyle content. Published at weekly.tw93.fun with 292 issues since 2021.
+A: A Chinese-language weekly newsletter curating tech discoveries, interesting tools, and lifestyle content. Published at weekly.tw93.fun with 293 issues since 2021.
 
 **Q: How do I install Pake?**
 A: Run `npm install -g pake-cli`, then `pake <url>` to turn any webpage into a desktop app. Pre-built popular apps are also available on the GitHub releases page.
@@ -1001,6 +1001,7 @@ From [tw93.fun](https://tw93.fun) (10 most recent):
 
 From [weekly.tw93.fun](https://weekly.tw93.fun) (潮流周刊, 12 most recent):
 
+- [第293期 - 西溪水杉](https://weekly.tw93.fun/posts/293/) (2026-12-07)
 - [第292期 - 亚运公园](https://weekly.tw93.fun/posts/292/) (2026-11-30)
 - [第291期 - 晚秋良渚](https://weekly.tw93.fun/posts/291/) (2026-11-23)
 - [第290期 - 见到李志](https://weekly.tw93.fun/posts/290/) (2026-11-16)
@@ -1012,12 +1013,12 @@ From [weekly.tw93.fun](https://weekly.tw93.fun) (潮流周刊, 12 most recent):
 - [第284期 - 小资餐厅](https://weekly.tw93.fun/posts/284/) (2026-09-28)
 - [第283期 - 经典电影](https://weekly.tw93.fun/posts/283/) (2026-09-21)
 - [第282期 - 夜雾上海](https://weekly.tw93.fun/posts/282/) (2026-09-14)
-- [第281期 - 越王的剑](https://weekly.tw93.fun/posts/281/) (2026-09-07)
 
 ## Weekly Issues (English)
 
 From [weekly.tw93.fun/en](https://weekly.tw93.fun/en/) (Tw93 Weekly, 12 most recent):
 
+- [293. Xixi Dawn Redwoods](https://weekly.tw93.fun/en/posts/293/) (2026-12-07)
 - [292. Asian Games Park](https://weekly.tw93.fun/en/posts/292/) (2026-11-30)
 - [291. Late Autumn in Liangzhu](https://weekly.tw93.fun/en/posts/291/) (2026-11-23)
 - [290. Meeting Li Zhi](https://weekly.tw93.fun/en/posts/290/) (2026-11-16)
@@ -1029,7 +1030,6 @@ From [weekly.tw93.fun/en](https://weekly.tw93.fun/en/) (Tw93 Weekly, 12 most rec
 - [284. A Stylish Restaurant](https://weekly.tw93.fun/en/posts/284/) (2026-09-28)
 - [283. Classic Films](https://weekly.tw93.fun/en/posts/283/) (2026-09-21)
 - [282. Night Fog Shanghai](https://weekly.tw93.fun/en/posts/282/) (2026-09-14)
-- [281. Sword of the Yue King](https://weekly.tw93.fun/en/posts/281/) (2026-09-07)
 
 ## Links
 
