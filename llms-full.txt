@@ -9,7 +9,7 @@ Tw93 is a product engineer based in Hangzhou, China. He designs, builds, and mai
 - **Values**: Believes in AI, invests in AI, believes in long-termism. Dislikes tech celebrity culture and hype.
 - **Philosophy**: Tools should be small, fast, and solve one problem well.
 - **How readers describe the work**: not chasing hype, restraint over feature count, light and genuinely usable, attention to aesthetic detail, long-termism, and something of the Hackers & Painters spirit. In the original Chinese: 不追热点、简洁克制、轻量好用、审美细节、长期主义、黑客与画家的气质.
-- **GitHub**: 179K+ stars, 18K+ forks, 14,099 followers
+- **GitHub**: 179K+ stars, 18K+ forks, 14,104 followers
 
 He prefers Rust for performance-critical systems, Swift for macOS-native experiences, and keeps dependencies minimal. He actively maintains his projects, responds to community issues, and publishes a weekly newsletter (潮流周刊) covering tech discoveries and lifestyle.
 
@@ -34,11 +34,11 @@ Pake wraps any web page into a native desktop application using Tauri v2. A typi
 
 - Website: https://pake.run
 - Source: https://github.com/tw93/Pake
-- Stars: 64,287
-- Forks: 13,122
+- Stars: 64,299
+- Forks: 13,127
 - Stack: Rust, Tauri v2, TypeScript
 - License: GPL-3.0
-- Latest Release: V3.21.0 "Doorway" (2026-11-23)
+- Latest Release: V3.22.0 "Anchor" (2026-12-07)
 - Install: `npm install -g pake-cli`
 
 **Features:**
@@ -113,7 +113,7 @@ Kaku (書く) is a deeply customized WezTerm fork for macOS. It keeps full Lua a
 
 - Website: https://kaku.fun
 - Source: https://github.com/tw93/Kaku
-- Stars: 6,291
+- Stars: 6,295
 - Forks: 333
 - Stack: Rust, Lua, Metal/GPU
 - License: MIT
@@ -205,7 +205,7 @@ MiaoYan (妙言) is a native Markdown note app. The recommended App Store editio
 - Stack: Swift, AppKit
 - License: MIT
 - Requirements: macOS 12.0 or later. The App Store edition also runs on iPhone and iPad with iOS 18.0 or later.
-- Latest Release: V4.13.0 "Teostra 🦁" (2026-12-03)
+- Latest Release: V4.14.0 "Zinogre 🐺" (2026-12-07)
 - Install: `brew install --cask miaoyan`
 
 **Features:**
@@ -279,8 +279,8 @@ The open-source Mac app is also available through Homebrew (`brew install --cask
 Mole is a macOS system maintenance tool that runs in the terminal. It clears caches, removes apps with their leftovers, runs maintenance tasks, maps disk usage, and shows live system status. Built with Shell and Go, licensed GPL-3.0. Mole for Mac (https://mole.fit) is a separate paid native app with its own code and licence, not a GUI wrapper around this CLI.
 
 - Source: https://github.com/tw93/Mole
-- Stars: 77,398
-- Forks: 2,817
+- Stars: 77,512
+- Forks: 2,824
 - Stack: Shell, Go
 - License: GPL-3.0
 - Requirements: macOS (macOS 12 or later; macOS 14 or later for the Homebrew path). A separate Windows CLI lives on the windows branch and installs with `scoop install mole`.
@@ -499,7 +499,7 @@ A: No. Yado is a closed source commercial product. Guides, bug reports and featu
 Waza is a pack of eight skills that give an AI coding agent a repeatable workflow for planning, UI work, review, debugging, prose, research, reading sources, and config audits. One install writes a canonical copy into the shared ~/.agents/skills store, so Claude Code, Codex, Cursor, Antigravity CLI, and other agents reading that directory pick it up.
 
 - Source: https://github.com/tw93/Waza
-- Stars: 7,675
+- Stars: 7,692
 - Forks: 440
 - Stack: Markdown, Shell
 - License: MIT
@@ -569,7 +569,7 @@ Kami is a document design system that produces beautifully typeset PDFs. It uses
 
 - Website: https://kami.tw93.fun
 - Source: https://github.com/tw93/Kami
-- Stars: 12,747
+- Stars: 12,767
 - Forks: 598
 - Stack: HTML, CSS, Python
 - License: MIT
@@ -680,7 +680,7 @@ Maple is a set of three Chrome extensions for browsing with the bookmark bar hid
 - Maple NewTab: Renaissance art, Bing image, Weekly picture, or blank backgrounds
 - Maple Theme: a plain white Chrome theme
 
-### tw93 Profile (255 stars)
+### tw93 Profile (256 stars)
 
 Tw93's GitHub profile repository. Uses automated workflows to keep the README updated with latest project stats, blog posts, and activity.
 
