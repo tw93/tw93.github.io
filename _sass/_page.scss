@@ -250,6 +250,9 @@ iframe {
   }
   .giscus-container {
     margin: 0 0 15px 0;
+    &:where(:last-child) {
+      margin-bottom: 0;
+    }
     padding: 20px 15px;
     background-color: $white;
     @media #{$medium} {
@@ -268,6 +271,16 @@ iframe {
   }
 }
 
+#page .entry-content:where(:last-child) {
+  margin-bottom: 0;
+  @media #{$medium} {
+    margin-bottom: 30px;
+  }
+  @media #{$large} {
+    margin-bottom: 34px;
+  }
+}
+
 #post {
   &.has-post-toc {
     .entry-content h2,
@@ -278,6 +291,12 @@ iframe {
 
   .post-shell {
     position: relative;
+  }
+
+  // Keep the last child's bottom margin inside #main ($body-color) so it never
+  // collapses out onto the white mobile body below the card.
+  .post-followup {
+    display: flow-root;
   }
 
   .post-toc {
@@ -426,7 +445,7 @@ iframe {
 .read-more {
   display: block;
   position: relative;
-  margin: 40px 0 48px 0;
+  margin: 40px 0 0;
   padding: 40px 15px 25px;
   background-color: $white;
   @media #{$medium} {
