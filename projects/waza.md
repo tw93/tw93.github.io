@@ -6,7 +6,7 @@ Waza is an open source project by [Tw93](https://tw93.fun) with 7.7K GitHub star
 
 License: MIT
 
-Latest release: v3.43.0 (2026-12-03)
+Latest release: v3.44.0 (2026-12-11)
 
 ## Key Features
 
