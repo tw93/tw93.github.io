@@ -73,7 +73,7 @@ Yes. Mole for Mac at https://mole.fit is the native SwiftUI app. It is a separat
 
 **Does Mole work on Linux?**
 
-No. Mole is built for macOS and relies on macOS-specific APIs like mdfind, LaunchAgent/LaunchDaemon, and TCC for safe operations. A separate Windows CLI lives on the windows branch and installs with `scoop install mole`, but there is no Linux version.
+Yes. A dedicated Linux CLI lives on the linux branch (https://github.com/tw93/Mole/tree/linux) and installs with `curl -fsSL https://raw.githubusercontent.com/tw93/Mole/linux/install.sh | bash`. A separate Windows CLI lives on the windows branch (`scoop install mole`), and the desktop app is available for macOS and Windows.
 
 ## Links
 

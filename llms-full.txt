@@ -113,7 +113,7 @@ Kaku (書く) is a deeply customized WezTerm fork for macOS. It keeps full Lua a
 
 - Website: https://kaku.fun
 - Source: https://github.com/tw93/Kaku
-- Stars: 6,309
+- Stars: 6,310
 - Forks: 336
 - Stack: Rust, Lua, Metal/GPU
 - License: MIT
@@ -279,7 +279,7 @@ The open-source Mac app is also available through Homebrew (`brew install --cask
 Mole is a macOS system maintenance tool that runs in the terminal. It clears caches, removes apps with their leftovers, runs maintenance tasks, maps disk usage, and shows live system status. Built with Shell and Go, licensed GPL-3.0. Mole for Mac (https://mole.fit) is a separate paid native app with its own code and licence, not a GUI wrapper around this CLI.
 
 - Source: https://github.com/tw93/Mole
-- Stars: 78,020
+- Stars: 78,025
 - Forks: 2,842
 - Stack: Shell, Go
 - License: GPL-3.0
@@ -318,7 +318,7 @@ A: `mo clean` (cache and leftover cleanup), `mo uninstall` (app removal with lef
 A: Yes. Mole for Mac at https://mole.fit is the native SwiftUI app. It is a separate paid product ($19 one-time, lifetime updates, 2 Macs per license) and adds a disk treemap, a bento status dashboard, a menu bar HUD, fan controls, startup management, and in-app app updates. On Windows, the native app is Mole for Windows at https://mole.fit/windows, a separate paid product with its own license. The CLI stays free and open source for terminal workflows.
 
 **Q: Does Mole work on Linux?**
-A: No. Mole is built for macOS and relies on macOS-specific APIs like mdfind, LaunchAgent/LaunchDaemon, and TCC for safe operations. A separate Windows CLI lives on the windows branch and installs with `scoop install mole`, but there is no Linux version.
+A: Yes. A dedicated Linux CLI lives on the linux branch (https://github.com/tw93/Mole/tree/linux) and installs with `curl -fsSL https://raw.githubusercontent.com/tw93/Mole/linux/install.sh | bash`. A separate Windows CLI lives on the windows branch (`scoop install mole`), and the desktop app is available for macOS and Windows.
 
 #### README Excerpt
 
@@ -499,7 +499,7 @@ A: No. Yado is a closed source commercial product. Guides, bug reports and featu
 Waza is a pack of eight skills that give an AI coding agent a repeatable workflow for planning, UI work, review, debugging, prose, research, reading sources, and config audits. One install writes a canonical copy into the shared ~/.agents/skills store, so Claude Code, Codex, Cursor, Antigravity CLI, and other agents reading that directory pick it up.
 
 - Source: https://github.com/tw93/Waza
-- Stars: 7,727
+- Stars: 7,729
 - Forks: 442
 - Stack: Markdown, Shell
 - License: MIT
