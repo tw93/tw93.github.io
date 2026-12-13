@@ -8,7 +8,7 @@ Kaku is an open source project by [Tw93](https://tw93.fun) with 6.3K GitHub star
 
 License: MIT
 
-Latest release: V0.32.0 (2026-12-03)
+Latest release: V0.33.0 (2026-12-12)
 
 ## Key Features
 
