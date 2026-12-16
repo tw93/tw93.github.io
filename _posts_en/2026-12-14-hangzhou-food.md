@@ -61,3 +61,19 @@ I've lived in Hangzhou for almost 11 years, and one thing I've always loved doin
 30. Tian Jinhua Braised Luosifen: Really good Guangxi snail rice noodles with a line almost every day. Their stir-fried luosifen in particular is amazing, a huge plate that's almost too big to finish. Around 20 RMB per person, so good!
 31. Shengji Pork Offal Congee: Their Chaoshan-style congee is wonderful. Don't let the name scare you off, you can order pure lean pork, super fresh meat simmered just right. Pair it with their sand-onion beef, unbeatable. Around 60 RMB per person.
 32. Dameile Polo: Delicious Xinjiang lamb rib pilaf. I used to go here all the time when I lived nearby a few years ago. The lamb is tender and flavorful, and paired with the rice it's fantastic. Around 40 RMB per person.
+
+## Reader Additions
+
+After sharing this list, I got a wave of replies and feedback from friends and readers, some giving a +1 to places already on the list, and plenty recommending their own favorites. Maybe this is why I love sharing good things so much: you naturally get great recommendations back from everyone else, a lot like how I think of open-source communities.
+
+The spots from my original list that got the most +1s are Yuniudao, Yueya Freedom Restaurant, Qingchun Pumen, No. 18 Brewpub, Roubenjia, THREE FINGERS, and Fei Dachu. Put these near the top when you go, haha.
+
+Here are the new places readers recommended:
+
+1. Zhejiang & Cantonese cuisine: Tiedingxian (Michelin Bib Gourmand three years in a row), Fuyuanju (the branch by Xixi Wetland, crispy oil-drenched chicken is the must-order), Yema, Xin Rong Ji, Xinxin Hotel, Chuanjia in West Hangzhou, and Yueshun (Cantonese, great sizzling baby cuttlefish claypot and roast pigeon).
+2. Noodles: Xiaobianzi Noodles (recommended by several commenters, definitely on my list to try).
+3. Burgers & BBQ: Tufu Burger and Paomachang Burger (together with THREE FINGERS, locals call them Hangzhou's big three burger joints), and Tokyo Yakiniku on Pingfeng Street.
+4. Spicy food: Erjie Sichuan, Chenji Sichuan on Jucheng Road (generous portions and great value), Aying Sichuan in Gongshu, Xiangyue Wukanshang (Hunan), Yueyanglou (Hunan in Binjiang, plain interior but great flavor), Baobao Stir-Fry (Jiangxi style with a hint of sweetness), and Tiangengji (Hunan).
+5. Hotpot & lamb: Yu Afu (beef hotpot with refreshing stir-fried rice noodles), Lanji Niufu (fresh, sweet sliced beef hotpot), 313 Yangzhuang (roast lamb chops and nourishing lamb soup), and the Pingfeng Street sour bean-broth beef hotpot buffet (someone also gave a shout-out to the drinks at Huizhi).
+
+Haha, feel free to keep adding your picks in the comments, and of course recommend great places in your own city too so I know right where to eat next time I visit!
