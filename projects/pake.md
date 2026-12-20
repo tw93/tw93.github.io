@@ -8,7 +8,7 @@ Pake is an open source project by [Tw93](https://tw93.fun) with 64.6K GitHub sta
 
 License: GPL-3.0
 
-Latest release: V3.22.0 (2026-12-07)
+Latest release: V3.23.0 (2026-12-20)
 
 ## Key Features
 
