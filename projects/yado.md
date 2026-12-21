@@ -1,6 +1,6 @@
 # Yado
 
-> Native Mac app for managing an iPhone over USB: clean up photos and apps, move files, and keep local backups.
+> Native Mac app for managing an iPhone over USB or Wi-Fi. Clean up photos and apps, move files and keep local backups.
 
 Website: https://yado.house
 
@@ -47,7 +47,7 @@ $19 once for two Macs, with all future updates. Each action can be tried twice f
 
 **What does Yado need to run?**
 
-A Mac on macOS 14 or later and an iPhone. Connect the unlocked iPhone by USB and accept Trust the first time. After Connect over Wi-Fi is turned on, the overview, apps, files and backups also work over Wi-Fi; photo-library access, restore, screenshots and screen recording need a cable.
+A Mac on macOS 14 or later and an iPhone. Connect the unlocked iPhone by USB and accept Trust the first time. After Connect over Wi-Fi is turned on, you can browse and export photos, manage apps, move files and back up over Wi-Fi. Restoring a backup, taking screenshots and recording the screen still require a cable.
 
 **Does Yado work with iPad, Android or Windows?**
 
