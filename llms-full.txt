@@ -34,8 +34,8 @@ Pake wraps any web page into a native desktop application using Tauri v2. A typi
 
 - Website: https://pake.run
 - Source: https://github.com/tw93/Pake
-- Stars: 64,635
-- Forks: 13,175
+- Stars: 64,643
+- Forks: 13,178
 - Stack: Rust, Tauri v2, TypeScript
 - License: GPL-3.0
 - Latest Release: V3.23.0 "Trim" (2026-12-20)
@@ -200,12 +200,12 @@ MiaoYan (妙言) is a native Markdown note app. The recommended App Store editio
 
 - Website: https://miaoyan.app
 - Source: https://github.com/tw93/MiaoYan
-- Stars: 8,907
+- Stars: 8,906
 - Forks: 535
 - Stack: Swift, AppKit
 - License: MIT
 - Requirements: macOS 12.0 or later. The App Store edition also runs on iPhone and iPad with iOS 18.0 or later.
-- Latest Release: V4.14.0 "Zinogre 🐺" (2026-12-07)
+- Latest Release: V4.16.0 "Lagiacrus 🌊" (2026-12-21)
 - Install: `brew install --cask miaoyan`
 
 **Features:**
@@ -279,8 +279,8 @@ The open-source Mac app is also available through Homebrew (`brew install --cask
 Mole is a macOS system maintenance tool that runs in the terminal. It clears caches, removes apps with their leftovers, runs maintenance tasks, maps disk usage, and shows live system status. Built with Shell and Go, licensed GPL-3.0. Mole for Mac (https://mole.fit) is a separate paid native app with its own code and licence, not a GUI wrapper around this CLI.
 
 - Source: https://github.com/tw93/Mole
-- Stars: 78,691
-- Forks: 2,894
+- Stars: 78,738
+- Forks: 2,896
 - Stack: Shell, Go
 - License: GPL-3.0
 - Requirements: macOS (macOS 12 or later; macOS 14 or later for the Homebrew path). A separate Windows CLI lives on the windows branch and installs with `scoop install mole`.
@@ -517,8 +517,8 @@ A: No. Yado is a closed source commercial product. Guides, bug reports and featu
 Waza is a pack of eight skills that give an AI coding agent a repeatable workflow for planning, UI work, review, debugging, prose, research, reading sources, and config audits. One install writes a canonical copy into the shared ~/.agents/skills store, so Claude Code, Codex, Cursor, Antigravity CLI, and other agents reading that directory pick it up.
 
 - Source: https://github.com/tw93/Waza
-- Stars: 7,752
-- Forks: 440
+- Stars: 7,755
+- Forks: 439
 - Stack: Markdown, Shell
 - License: MIT
 - Latest Release: v3.44.0 "V3.44.0 Plain 🌿" (2026-12-11)
@@ -587,7 +587,7 @@ Kami is a document design system that produces beautifully typeset PDFs. It uses
 
 - Website: https://kami.tw93.fun
 - Source: https://github.com/tw93/Kami
-- Stars: 12,874
+- Stars: 12,873
 - Forks: 597
 - Stack: HTML, CSS, Python
 - License: MIT
