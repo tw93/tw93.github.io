@@ -80,6 +80,15 @@ h1 {
   }
 }
 
+.post-shell .entry-content > :is(.post-title, h2, h3) {
+  text-wrap-style: balance;
+}
+
+html:lang(en) .post-shell .entry-content > p:not(:has(br, img, video)),
+html:lang(en) .post-shell .entry-content li > p:not(:has(br, img, video)) {
+  text-wrap-style: pretty;
+}
+
 table,
 th,
 td {
