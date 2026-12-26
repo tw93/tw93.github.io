@@ -8,7 +8,7 @@ Kami is an open source project by [Tw93](https://tw93.fun) with 12.9K GitHub sta
 
 License: MIT
 
-Latest release: V1.21.0 (2026-12-03)
+Latest release: V1.22.0 (2026-12-25)
 
 ## Key Features
 
