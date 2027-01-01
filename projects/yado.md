@@ -15,7 +15,7 @@ License: Proprietary
 - Overview: battery health, Hardware Check (replaced parts and MDM status), cable speed and E-Marker wattage, storage trends, Lock When You Walk Away, Unlock with Device, framed screenshots and screen recording
 - Clean: duplicate photos, blurry shots, clutter, clutter videos, old screenshots, large videos and guided app cache clearing, each confirmed before anything leaves the device
 - Photos: browse over USB or Wi-Fi (including whole-library iCloud Photos dedup and semantic search, plus your Mac Photos library without a phone), export originals or JPG, run Incremental Photo Archive to a Mac or external drive, and verify copies before deletion
-- Apps: inspect storage use, uninstall selected apps, export CSV lists, archive and install IPA app versions over USB, and organize the Home Screen
+- Apps: inspect storage use, uninstall selected apps, export CSV lists, and archive and install IPA app versions over USB
 - Files & Encrypted Wi-Fi Share: browse accessible media and app Documents over USB or Wi-Fi, drop files onto the menu bar swallow icon, or share photos, files, links and text from iOS via the Send to Mac Share Extension
 - Backups: incremental and scheduled local backups on Mac or external drives with encryption, validation and restore; browse and search contacts, notes and messages, export conversations as HTML or PDF with attachments, and export per-app files
 - Yado for iPhone (free on the App Store, including mainland China): Lock When You Walk Away, Unlock with Device, Mac trackpad, Presentation Remote for Keynote, PowerPoint and Preview, encrypted LAN sharing, Memories, Search, and in-library photo delete confirmation
