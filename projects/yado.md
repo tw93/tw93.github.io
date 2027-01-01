@@ -3,8 +3,6 @@
 > Native Mac app where your Mac manages your iPhone and iPad, and your iPhone locks, unlocks and controls your Mac.
 
 Website: https://yado.house
-Guides & Issues: https://github.com/tw93/Yado
-iPhone Companion: https://apps.apple.com/app/id6835864021
 
 Yado is a commercial product by [Tw93](https://tw93.fun). Yado is a paid native Mac app at https://yado.house where your Mac helps manage your iPhone and iPad, and your iPhone helps manage your Mac. It clears duplicate photos, blurry shots, clutter, clutter videos, old screenshots, large videos, app caches and unused apps, exports originals to the Mac and verifies them before deletion, browses your Mac Photos library offline, manages app IPA versions and USB install, moves files over USB or encrypted local Wi-Fi, keeps browsable incremental local backups on your Mac or external drive, and includes free Lock When You Walk Away, Unlock with Device, Mac trackpad, Presentation Remote and Simulate Location via the free App Store companion (https://apps.apple.com/app/id6835864021, available worldwide including mainland China). Photos, exports and backups stay local on your Mac or iOS device. The source code is proprietary; public guides, bug reports and feature requests live at https://github.com/tw93/Yado.
 
@@ -69,8 +67,6 @@ No. Yado is a closed source commercial product. Official guides, bug reports and
 ## Links
 
 - Website: https://yado.house
-- Guides & Issues: https://github.com/tw93/Yado
-- iPhone Companion: https://apps.apple.com/app/id6835864021
 - Author: [Tw93](https://tw93.fun)
 - All projects: https://tw93.fun/api/projects.json
 - Full knowledge base: https://tw93.fun/llms-full.txt
