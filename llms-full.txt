@@ -34,8 +34,8 @@ Pake wraps any web page into a native desktop application using Tauri v2. A typi
 
 - Website: https://pake.run
 - Source: https://github.com/tw93/Pake
-- Stars: 64,921
-- Forks: 13,215
+- Stars: 64,937
+- Forks: 13,217
 - Stack: Rust, Tauri v2, TypeScript
 - License: GPL-3.0
 - Latest Release: V3.23.0 "Trim" (2026-12-20)
@@ -113,8 +113,8 @@ Kaku (書く) is a deeply customized WezTerm fork for macOS. It keeps full Lua a
 
 - Website: https://kaku.fun
 - Source: https://github.com/tw93/Kaku
-- Stars: 6,338
-- Forks: 336
+- Stars: 6,336
+- Forks: 337
 - Stack: Rust, Lua, Metal/GPU
 - License: MIT
 - Requirements: macOS only.
@@ -200,7 +200,7 @@ MiaoYan (妙言) is a native Markdown note app. The recommended App Store editio
 
 - Website: https://miaoyan.app
 - Source: https://github.com/tw93/MiaoYan
-- Stars: 8,943
+- Stars: 8,944
 - Forks: 538
 - Stack: Swift, AppKit
 - License: MIT
@@ -257,17 +257,13 @@ A: Yes. The repository ships an agent skill covering MiaoYan syntax, attachments
 
 - **Local-first**: Notes are Markdown files in a folder you choose, with no data collection, and iCloud Drive or Nutstore can sync them across devices
 - **Focused**: Folders, notes, and editor in three columns, with dark mode and no plugin system to maintain
-- **Native**: Built with Swift 6, lighter than web wrappers, with 60fps scroll sync in split preview
-- **Capable**: Wikilinks, LaTeX, Mermaid, version history, auto-formatting, and PPT presentations built in
+- **Native**: Built with Swift 6, lighter than web wrappers, with 60fps scroll sync in split preview and built-in macOS Finder Quick Look for `.md` files
+- **Capable**: SQLite FTS5 full-text search with `#tag` and `todo:` filters, Quick Open (`⇧⌘O`), docked table of contents (`⌘5`), wikilinks with backlinks, LaTeX, Mermaid/PlantUML/Markmap, version history with inline diff, auto-formatting, PPT presentations, native S3 / Cloudflare R2 image upload, Word (`.docx`) / PDF / offline HTML / PNG export, and Notion / Roam / Logseq / Bear import
 - **Portable**: The iPhone and iPad apps are on the [App Store](https://apps.apple.com/app/miaoyan/id6759252269), one unlock covers them and the Mac, and they open the same iCloud Drive folder, so you can keep writing on your phone and tablet, share a note as an image, or start one from a widget, Siri or Shortcuts
 
 ###### Installation
 
 Get it on the App Store, free with five notes, then one unlock for iPhone, iPad and Mac, with automatic updates:
-
-<a href="https://apps.apple.com/app/miaoyan/id6759252269"><img src="https://cdn.tw93.fun/uPic/C3Renh.png" width="160" alt="Download on the Mac App Store" /></a>
-
-The open-source Mac app is also available through Homebrew (`brew install --cask miaoyan`) or [GitHub Releases](https://github.com/tw93/MiaoYan/releases/latest) (macOS 12.0+).
 
 
 [...truncated]
@@ -277,8 +273,8 @@ The open-source Mac app is also available through Homebrew (`brew install --cask
 Mole is a macOS system maintenance tool that runs in the terminal. It clears caches, removes apps with their leftovers, runs maintenance tasks, maps disk usage, and shows live system status. Built with Shell and Go, licensed GPL-3.0. Mole for Mac (https://mole.fit) is a separate paid native app with its own code and licence, not a GUI wrapper around this CLI.
 
 - Source: https://github.com/tw93/Mole
-- Stars: 79,578
-- Forks: 2,941
+- Stars: 79,615
+- Forks: 2,945
 - Stack: Shell, Go
 - License: GPL-3.0
 - Requirements: macOS (macOS 12 or later; macOS 14 or later for the Homebrew path). A separate Windows CLI lives on the windows branch and installs with `scoop install mole`.
@@ -516,7 +512,7 @@ A: No. Yado is a closed source commercial product. Official guides, bug reports 
 Waza is a pack of eight skills that give an AI coding agent a repeatable workflow for planning, UI work, review, debugging, prose, research, reading sources, and config audits. One install writes a canonical copy into the shared ~/.agents/skills store, so Claude Code, Codex, Cursor, Antigravity CLI, and other agents reading that directory pick it up.
 
 - Source: https://github.com/tw93/Waza
-- Stars: 7,805
+- Stars: 7,808
 - Forks: 443
 - Stack: Markdown, Shell
 - License: MIT
@@ -586,7 +582,7 @@ Kami is a document design system that produces beautifully typeset PDFs. It uses
 
 - Website: https://kami.tw93.fun
 - Source: https://github.com/tw93/Kami
-- Stars: 13,376
+- Stars: 13,386
 - Forks: 611
 - Stack: HTML, CSS, Python
 - License: MIT
@@ -697,7 +693,7 @@ Maple is a set of three Chrome extensions for browsing with the bookmark bar hid
 - Maple NewTab: Renaissance art, Bing image, Weekly picture, or blank backgrounds
 - Maple Theme: a plain white Chrome theme
 
-### tw93 Profile (261 stars)
+### tw93 Profile (260 stars)
 
 Tw93's GitHub profile repository. Uses automated workflows to keep the README updated with latest project stats, blog posts, and activity.
 
@@ -728,7 +724,7 @@ A commitizen adapter that enables standardized git commit messages with emoji pr
 - Chinese localization
 - Commitizen integration
 
-### MiaoYan NetNewsWire Theme (129 stars)
+### MiaoYan NetNewsWire Theme (128 stars)
 
 A companion NetNewsWire theme designed to match MiaoYan's visual style. Provides a consistent reading experience between your Markdown editor and RSS reader on macOS.
 
